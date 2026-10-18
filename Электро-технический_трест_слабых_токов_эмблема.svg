@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="50.276878mm"
+   height="63.40255mm"
+   viewBox="0 0 50.276878 63.40255"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   sodipodi:docname="Электро-технический трест слабых токов эмблема.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#cccccc"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="1.6819304"
+     inkscape:cx="-125.45109"
+     inkscape:cy="236.93014"
+     inkscape:window-width="2560"
+     inkscape:window-height="1361"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid236"
+       originx="-46.997128"
+       originy="-21.969366" />
+  </sodipodi:namedview>
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-46.997128,-21.969366)">
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="M 71.431298,27.739976 V 81.642334"
+       id="path238" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       d="M 81.560437,54.3206 H 91.7587"
+       id="path238-8"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path3929"
+       sodipodi:type="arc"
+       sodipodi:cx="-89.07666"
+       sodipodi:cy="12.459061"
+       sodipodi:rx="20.999971"
+       sodipodi:ry="20.999907"
+       sodipodi:start="0.023201393"
+       sodipodi:end="4.6754678"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="M -68.082341,12.946244 A 20.999971,20.999907 0 0 1 -89.143031,33.458862 20.999971,20.999907 0 0 1 -110.07364,12.813529 20.999971,20.999907 0 0 1 -89.851828,-8.5265342"
+       transform="rotate(-134.69046)" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4.00005;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path6844"
+       sodipodi:type="arc"
+       sodipodi:cx="-89.59227"
+       sodipodi:cy="12.598448"
+       sodipodi:rx="28.614943"
+       sodipodi:ry="28.612566"
+       sodipodi:start="0.023201393"
+       sodipodi:end="1.5369672"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="M -60.985029,13.26224 A 28.614943,28.612566 0 0 1 -88.624436,41.194643"
+       transform="matrix(-0.70064256,-0.71351244,0.70831079,-0.70590072,0,0)" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:4.00362;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+       id="path9759"
+       sodipodi:type="arc"
+       sodipodi:cx="9.0012598"
+       sodipodi:cy="-89.163879"
+       sodipodi:rx="13.699388"
+       sodipodi:ry="13.708249"
+       sodipodi:start="6.2197295"
+       sodipodi:end="4.766015"
+       sodipodi:open="true"
+       sodipodi:arc-type="arc"
+       d="M 22.673075,-90.033164 A 13.699388,13.708249 0 0 1 14.673311,-76.685807 13.699388,13.708249 0 0 1 -0.63794299,-79.42316 13.699388,13.708249 0 0 1 -3.5238981,-94.71667 13.699388,13.708249 0 0 1 9.7355514,-102.85242"
+       transform="matrix(0.72434999,-0.68943245,-0.73174354,-0.68158007,0,0)" />
+  </g>
+</svg>
